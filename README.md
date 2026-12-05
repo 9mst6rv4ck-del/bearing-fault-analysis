@@ -43,6 +43,18 @@ The `.mat` files are not included. Download them from the link above into a fold
 The raw spectra show why the 2–5 kHz band was chosen: the faulty bearings carry strong energy at roughly
 2.5–4 kHz, where each impact rings the bearing structure.
 
+## Diagnostic summary and recommended actions
+These recommendations treat the signals as if they came from plant equipment; the data itself is from a laboratory test rig.
+
+| Bearing | Finding | Confidence | Recommended action |
+|---|---|---|---|
+| Outer-race fault (130) | Strong peak at BPFO with four harmonics | High | Schedule replacement at the next planned shutdown; trend vibration more often until then; check lubrication and mounting; confirm a spare is in stock |
+| Inner-race fault (105) | Peak at BPFI with harmonics and shaft-speed sidebands | High | Plan replacement; increase monitoring frequency; inspect the removed bearing to confirm the diagnosis |
+| Ball fault (118) | No clear rolling-element peak; small cage-frequency component | Low | Re-measure with longer recordings and other sensor locations; trend over time before acting |
+| Healthy (97) | No peaks at fault frequencies | — | Continue routine monitoring |
+
+In practice, each finding would be documented in a work order in the maintenance management system, and the removed bearing inspected to confirm the root cause.
+
 ## Notes and limitations
 - The healthy-bearing file is treated as 48 kHz, following reports that the CWRU baseline files were recorded
   at that rate. To check, the script's printed "1x peak" for this file should be near the shaft speed (about 29.9 Hz).
